@@ -1,0 +1,9 @@
+azure-identity
+azure-ai-ml
+python-dotenv
+pandas
+numpy
+scikit-learn
+matplotlib
+requests
+joblib
